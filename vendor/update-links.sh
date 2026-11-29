@@ -19,9 +19,9 @@ sedpath=$(which sed)
 checkerror $? "sed is not found"
 
 # Below variables to replace when script is complete
-OLDREV="2026-11-28-1eab28e7b5"
-OLDFILENAMESTD="mpv-dev-x86_64-20261128-git-1eab28e7b5.7z"
-OLDFILENAMEARM="mpv-dev-aarch64-20261128-git-1eab28e7b5.7z"
+OLDREV="2026-11-29-6a98198312"
+OLDFILENAMESTD="mpv-dev-x86_64-20261129-git-6a98198312.7z"
+OLDFILENAMEARM="mpv-dev-aarch64-20261129-git-6a98198312.7z"
 
 # Get the new links
 echo "Checking for updates..."
