@@ -9,9 +9,9 @@ import os
 def download_libmpv_win(root_dir, extract: bool = True):
     # Download LibMPV for Windows
     output_dir = root_dir + "/libmpv-win"
-    revision = "2026-12-27-5338090dfa"
-    filename_amd = "mpv-dev-x86_64-20261227-git-5338090dfa.7z"
-    filename_arm = "mpv-dev-aarch64-20261227-git-5338090dfa.7z"
+    revision = "2026-12-29-58b912f0c0"
+    filename_amd = "mpv-dev-x86_64-20261229-git-58b912f0c0.7z"
+    filename_arm = "mpv-dev-aarch64-20261229-git-58b912f0c0.7z"
     link_base = "https://github.com/zhongfly/mpv-winbuild/releases/download/"
     path_amd = output_dir + '/' + filename_amd
     path_arm = output_dir + '/' + filename_arm
